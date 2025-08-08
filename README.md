@@ -1,4 +1,3 @@
-# Classic-Navigation-vs.-Reinforcement-Learning-Navigation
 # Classic Navigation Stack vs. Navigation with Reinforcement Learning
 
 ## Introduction
